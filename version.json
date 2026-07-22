@@ -1,0 +1,11 @@
+{
+  "tag_name": "1.5",
+  "name": "NeonPlayer v1.5",
+  "body": "New Now Playing indicator added\nFavorites bug fixed\nPerformance improved",
+  "assets": [
+    {
+      "name": "NeonPlayer_v1.5.apk",
+      "browser_download_url": "https://github.com/s23427783-ai/zaki-ai/releases/download/1.5/NeonPlayer_v1.5.apk"
+    }
+  ]
+}
